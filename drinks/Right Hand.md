@@ -21,4 +21,4 @@
 - Nick & Nora glass
 
 ## Rating
-- ★★★★☆
+- ★★★☆☆
