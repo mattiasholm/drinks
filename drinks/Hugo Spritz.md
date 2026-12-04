@@ -11,10 +11,10 @@
 ## Instructions
 - Add elderflower liqueur
 - Muddle mint leaves
-- Add lime wedges
 - Add sparkling wine
 - Add soda water
 - Add ice cubes
+- Add lime wedges
 
 ## Glassware
 - Copa glass

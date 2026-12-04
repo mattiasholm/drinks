@@ -8,9 +8,9 @@
 
 ## Instructions
 - Add calvados
-- Add lime wedges
 - Add tonic water
 - Add ice cubes
+- Add lime wedges
 
 ## Glassware
 - Copa glass

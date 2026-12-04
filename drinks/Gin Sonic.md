@@ -9,10 +9,10 @@
 
 ## Instructions
 - Add gin
-- Add lime wedges
 - Add soda water
 - Add tonic water
 - Add ice cubes
+- Add lime wedges
 
 ## Glassware
 - Highball glass
