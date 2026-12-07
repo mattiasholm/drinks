@@ -5,11 +5,11 @@
 - 3 cl `Campari`
 - 2 cl `lemon juice`
 - 2 cl `simple syrup`
-- 5 `grapes`
+- 5 `green grapes`
 - 16 `ice cubes`
 
 ## Instructions
-- Muddle grapes
+- Muddle green grapes
 - Add gin
 - Add Campari
 - Add lemon juice
