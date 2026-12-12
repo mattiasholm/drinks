@@ -2,8 +2,8 @@
 
 ## Ingredients
 - 3 cl `gin`
-- 3 cl `Campari`
-- 2 cl `lemon juice`
+- 2 cl `Campari`
+- 3 cl `lemon juice`
 - 2 cl `simple syrup`
 - 5 `green grapes`
 - 16 `ice cubes`
