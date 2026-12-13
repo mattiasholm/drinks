@@ -3,7 +3,7 @@
 ## Ingredients
 - 4 cl `rye whiskey`
 - 2 cl `orange juice`
-- 1 cl `lemon juice`
+- 2 cl `lemon juice`
 - 1 cl `grenadine`
 - 8 `ice cubes`
 
